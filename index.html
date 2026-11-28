@@ -372,7 +372,6 @@ function render(){
   $("#whyCards").innerHTML=t.why.map(function(w,i){return '<div class="card rv in"><div class="num">0'+(i+1)+'</div><h3>'+esc(w[0])+'</h3><p>'+esc(w[1])+'</p></div>'}).join("");
   $("#howTabs").innerHTML=t.how.map(function(h,i){return '<button aria-pressed="'+(i===step)+'" data-i="'+i+'"><span>0'+(i+1)+'</span>'+esc(h[0])+'</button>'}).join("");
   $("#howInfo").innerHTML='<span class="tag g">0'+(step+1)+' / 04</span><h3>'+esc(t.how[step][0])+'</h3><p>'+esc(t.how[step][1])+'</p>';
-  $("#feat").innerHTML=t.feat.map(function(w,i){return '<div class="card rv in"><div class="num">0'+(i+1)+'</div><h3>'+esc(w[0])+'</h3><p>'+esc(w[1])+'</p></div>'}).join("");
   $("#steps").innerHTML=t.steps.map(function(w,i){return '<div class="card rv in"><span class="tag">'+t.stepWord+' 0'+(i+1)+'</span><h3>'+esc(w[0])+'</h3><p>'+esc(w[1])+'</p></div>'}).join("");
   $("#roadmap").innerHTML=t.road.map(function(w){return '<div class="ph'+(w[3]?" on":"")+'"><span class="tag'+(w[3]?" g":"")+'">'+esc(w[0])+'</span><h3>'+esc(w[1])+'</h3><p>'+esc(w[2])+'</p></div>'}).join("");
   $("#princ").innerHTML=t.princ.map(function(w){return '<div class="card"><h3>'+esc(w[0])+'</h3><p>'+esc(w[1])+'</p></div>'}).join("");
