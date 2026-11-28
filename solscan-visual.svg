@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="SOLSCAN OS — un produit Seeker Nexus">
+  <defs>
+    <radialGradient id="bg" cx="70%" cy="20%" r="90%">
+      <stop offset="0" stop-color="#1a1430"/>
+      <stop offset="55%" stop-color="#0b0a1d"/>
+      <stop offset="100%" stop-color="#05050d"/>
+    </radialGradient>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9945FF"/>
+      <stop offset=".5" stop-color="#4C9BFF"/>
+      <stop offset="1" stop-color="#14F195"/>
+    </linearGradient>
+    <linearGradient id="gradCore" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9945FF"/>
+      <stop offset="1" stop-color="#14F195"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#14F195" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#14F195" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g fill="#ffffff" opacity=".5">
+    <circle cx="120" cy="90" r="1.6"/><circle cx="260" cy="700" r="1.4"/><circle cx="430" cy="60" r="1.3"/>
+    <circle cx="700" cy="760" r="1.6"/><circle cx="900" cy="120" r="1.3"/><circle cx="60" cy="400" r="1.4"/>
+    <circle cx="520" cy="300" r="1.1"/><circle cx="330" cy="820" r="1.4"/><circle cx="980" cy="800" r="1.3"/>
+    <circle cx="1550" cy="80" r="1.5"/><circle cx="1500" cy="700" r="1.3"/><circle cx="1120" cy="780" r="1.3"/>
+  </g>
+
+  <g transform="translate(80,175)">
+    <rect x="0" y="0" width="330" height="48" rx="24" fill="none" stroke="#14F195" stroke-opacity=".55" stroke-width="1.5"/>
+    <text x="165" y="31" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" letter-spacing="2" fill="#14F195">SÉCURITÉ · SOLANA · PRÊT</text>
+  </g>
+
+  <text x="80" y="340" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="110" fill="#ffffff">SOLSCAN</text>
+  <text x="80" y="460" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="110" fill="url(#grad)">OS</text>
+
+  <text x="80" y="548" font-family="Arial,Helvetica,sans-serif" font-size="30" fill="#b9c2e0">Le scanner de sécurité pour Solana et Anchor.</text>
+  <text x="80" y="590" font-family="Arial,Helvetica,sans-serif" font-size="30" fill="#b9c2e0">Avec l'assistant AEGIS.</text>
+
+  <g transform="translate(80,795)">
+    <g transform="translate(0,-6) scale(1.1)">
+      <path d="M12 2.5l8 4.75v9.5L12 21.5 4 16.75v-9.5L12 2.5z" fill="none" stroke="#5c6a94" stroke-width="1.4" stroke-linejoin="round"/>
+      <path d="M12 8.2l3.8 3.8-3.8 3.8-3.8-3.8z" fill="#5c6a94" fill-opacity=".5"/>
+    </g>
+    <text x="34" y="13" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" letter-spacing="2" fill="#8a93b8">UN PRODUIT SEEKER NEXUS</text>
+  </g>
+
+  <g transform="translate(1270,410)">
+    <circle r="150" fill="url(#glow)"/>
+    <circle r="168" fill="none" stroke="#14F195" stroke-width="3" opacity=".55"/>
+    <circle r="228" fill="none" stroke="url(#grad)" stroke-width="2.5" stroke-dasharray="3 9" opacity=".7"/>
+    <circle r="206" fill="none" stroke="url(#grad)" stroke-width="1.2" opacity=".35"/>
+    <g>
+      <circle cx="0" cy="-228" r="15" fill="#9945FF"/><circle cx="0" cy="-228" r="5.5" fill="#fff"/>
+      <circle cx="197.45" cy="-114" r="15" fill="#14F195"/><circle cx="197.45" cy="-114" r="5.5" fill="#fff"/>
+      <circle cx="197.45" cy="114" r="15" fill="#9945FF"/><circle cx="197.45" cy="114" r="5.5" fill="#fff"/>
+      <circle cx="0" cy="228" r="15" fill="#14F195"/><circle cx="0" cy="228" r="5.5" fill="#fff"/>
+      <circle cx="-197.45" cy="114" r="15" fill="#9945FF"/><circle cx="-197.45" cy="114" r="5.5" fill="#fff"/>
+      <circle cx="-197.45" cy="-114" r="15" fill="#14F195"/><circle cx="-197.45" cy="-114" r="5.5" fill="#fff"/>
+    </g>
+    <path d="M0,-143 L83,-106 L83,-9 C83,60 41,106 0,143 C-41,106 -83,60 -83,-9 L-83,-106 Z" fill="url(#gradCore)" fill-opacity=".55" stroke="url(#grad)" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M-34,-5 L-9,25 L44,-37" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
