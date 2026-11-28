@@ -47,7 +47,7 @@ h1{font-size:clamp(40px,6.4vw,84px);line-height:1.02;letter-spacing:-.035em}
 h2{font-size:clamp(30px,4.6vw,56px);line-height:1.06;letter-spacing:-.03em;max-width:20ch}
 h2.wide{max-width:26ch}
 .intro{color:var(--brume);max-width:66ch;margin-top:16px;font-size:18px}
-.rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.9,.3,1),transform .8s cubic-bezier(.2,.9,.3,1)}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .35s cubic-bezier(.2,.9,.3,1),transform .35s cubic-bezier(.2,.9,.3,1)}
 .rv.in{opacity:1;transform:none}
 .diag{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;margin-top:44px}
 .diag svg{width:100%;max-width:460px;margin:auto;display:block;overflow:visible}
@@ -240,30 +240,6 @@ footer .sl{font-weight:500;letter-spacing:.22em;font-size:13px}
   <div class="cta rv" style="margin-top:26px"><a class="btn pri" href="produits.html" data-t="seeAll"></a></div>
 </div></section>
 
-<section class="sec" id="rule"><div class="wrap">
-  <p class="lab rv" data-t="ruLab"></p><h2 class="rv wide" data-t="ruH2"></h2>
-  <div class="rule">
-    <div class="rv"><svg class="donut" viewBox="0 0 120 120" id="donut"><circle cx="60" cy="60" r="40" fill="none" stroke="rgba(148,163,184,.15)" stroke-width="14"/></svg>
-      <div class="legend"><div><i style="background:#14F195"></i><b>92 %</b><span data-t="ruA"></span></div><div><i style="background:#FFD21F"></i><b>3 %</b><span data-t="ruB"></span></div><div><i style="background:#9945FF"></i><b>5 %</b><span data-t="ruC"></span></div></div></div>
-    <div class="rv"><p class="intro" style="margin:0 0 6px" data-t="ruP"></p>
-      <div class="receipt"><h4>PUNCH : Clock'in</h4><small data-t="tkSub"></small><hr>
-        <div class="r"><span data-t="tkNet"></span><b>devnet</b></div><div class="r"><span data-t="tkSig"></span><b>••••••••</b></div><hr>
-        <div class="r"><span data-t="tkPerson"></span><b>92 %</b></div><div class="r"><span data-t="tkSkr"></span><b>3 %</b></div><div class="r"><span data-t="tkApp"></span><b>5 %</b></div><hr>
-        <div class="tg" data-t="tkTag"></div></div></div>
-  </div>
-</div></section>
-
-<section class="sec" id="try"><div class="wrap">
-  <p class="lab rv" data-t="teLab"></p><h2 class="rv" data-t="teH2"></h2>
-  <div class="steps" id="steps"></div>
-</div></section>
-
-<section class="sec" id="road"><div class="wrap">
-  <p class="lab rv" data-t="roLab"></p><h2 class="rv wide" data-t="roH2"></h2>
-  <div class="road" id="roadmap"></div>
-  <div class="princ" id="princ"></div>
-</div></section>
-
 <section class="sec" id="who"><div class="wrap">
   <p class="lab rv" data-t="whoLab"></p><h2 class="rv" data-t="whoH2"></h2>
   <div class="who rv"><div><p data-t="whoP1"></p><p data-t="whoP2"></p>
@@ -326,7 +302,7 @@ roLab:"Feuille de route de PUNCH",roH2:"Du hackathon au mainnet.",
 whoLab:"Par qui",whoH2:"Créé par AzumiZeus.",whoP1:"Développeur et designer web, AzumiZeus construit Seeker Nexus Ecosystem produit après produit. Chaque produit sort quand il est prêt.",whoP2:"Le code de PUNCH : Clock'in est public sur GitHub.",whoBtn:"Suivre @IncDifuse sur X",
 ctaH2:"Découvre les produits de l'écosystème.",ctaBtn:"Voir les produits →",
 footNote:"Les produits sont en devnet : aucun fonds réel en jeu. Le mainnet suivra, produit par produit.",
-why:[["Une présence souvent fausse","Beaucoup d'apps de preuve de présence ne vérifient rien : n'importe qui peut simuler un pointage depuis un navigateur. Ici, la preuve vient d'un vrai téléphone Seeker."],["Un argent opaque","La répartition est souvent cachée derrière un système de points qui prétend être de l'argent. Dans PUNCH, la règle est imprimée sur chaque reçu."],["Un téléphone fait pour Solana","Le Seeker signe ses transactions avec Seed Vault. Les apps de l'écosystème sont natives, pensées pour ce téléphone."]],
+why:[["Une présence souvent fausse","Beaucoup d'apps de preuve de présence ne vérifient rien : n'importe qui peut simuler un pointage depuis un navigateur. Ici, la preuve vient d'un vrai téléphone Seeker."],["Un argent opaque","La répartition est souvent cachée derrière un système de points qui prétend être de l'argent. Dans PUNCH, la règle est imprimée sur chaque reçu."],["Un téléphone fait pour Solana","PUNCH signe ses transactions sur le Seeker avec Seed Vault (aussi compatible Android). Les autres produits vivent là où ça a du sens : Zeus Protocol en app de bureau (Mac, Windows à venir), Aegis OmniSec et SOLSCAN OS en web."]],
 how:[["Une plateforme par produit","PUNCH est natif mobile (Expo / React Native, Seeker ou Android). Les autres sont ailleurs : Zeus Protocol en app de bureau (Mac, Windows à venir), Aegis OmniSec et SOLSCAN OS en web."],["Signé par le téléphone ou le wallet","Chaque action qui compte est signée : via Seed Vault sur le Seeker pour PUNCH, via un wallet Solana (navigateur ou bureau) pour les autres. Aucun chiffre modifié en douce."],["Règles claires","Chaque produit explique ses propres règles, directement sur sa page. Tu sais ce que tu signes avant de signer."],["Devnet d'abord","Chaque produit est testé sur devnet, puis passe en mainnet quand il est prêt. PUNCH attend les résultats du hackathon."]],
 feat:[["Pointage quotidien","Un tap par jour. Une transaction Solana signée par ton Seeker via Seed Vault enregistre que tu es là."],["Reçu vérifiable","Un ticket façon papier avec l'horodatage, la répartition exacte et un tampon on-chain."],["Missions payées","Confirmer qu'un lieu est ouvert, laisser un avis honnête, scanner un code. La liste est une démo en devnet."]],
 steps:[["Installer l'APK signé","Sur un Seeker ou un appareil Android avec un wallet compatible Mobile Wallet Adapter (Phantom, Solflare), réglé sur devnet."],["Suivre le guide","Un pas-à-pas pour tester chaque flux de l'app, et le pitch complet du projet pour le jury du hackathon."],["Vérifier on-chain","Les signatures de reçu sont visibles sur l'explorer Solana. Rien n'est simulé."]],
@@ -354,7 +330,7 @@ roLab:"PUNCH roadmap",roH2:"From hackathon to mainnet.",
 whoLab:"Who",whoH2:"Built by AzumiZeus.",whoP1:"Web developer and designer, AzumiZeus builds Seeker Nexus Ecosystem one product at a time. Each product ships when it's ready.",whoP2:"The code for PUNCH : Clock'in is public on GitHub.",whoBtn:"Follow @IncDifuse on X",
 ctaH2:"Discover the ecosystem's products.",ctaBtn:"See the products →",
 footNote:"Products run on devnet: no real funds at stake. Mainnet will follow, product by product.",
-why:[["Presence is often faked","Many proof-of-presence apps verify nothing: anyone can fake a check-in from a browser. Here, the proof comes from a real Seeker phone."],["Opaque money","The split is often hidden behind a points system pretending to be money. In PUNCH, the rule is printed on every receipt."],["A phone built for Solana","The Seeker signs its transactions with Seed Vault. Ecosystem apps are native, designed for this phone."]],
+why:[["Presence is often faked","Many proof-of-presence apps verify nothing: anyone can fake a check-in from a browser. Here, the proof comes from a real Seeker phone."],["Opaque money","The split is often hidden behind a points system pretending to be money. In PUNCH, the rule is printed on every receipt."],["A phone built for Solana","PUNCH signs its transactions on the Seeker with Seed Vault (also compatible with Android). The other products live wherever makes sense: Zeus Protocol as a desktop app (Mac, Windows coming), Aegis OmniSec and SOLSCAN OS on the web."]],
 how:[["A platform per product","PUNCH is mobile-native (Expo / React Native, Seeker or Android). The others aren't: Zeus Protocol is a desktop app (Mac, Windows coming), Aegis OmniSec and SOLSCAN OS are on the web."],["Signed by the phone or the wallet","Every action that matters is signed: through Seed Vault on the Seeker for PUNCH, through a Solana wallet (browser or desktop) for the others. No number quietly changed."],["Clear rules","Each product explains its own rules on its own page. You know what you sign before you sign."],["Devnet first","Each product is tested on devnet, then goes to mainnet when ready. PUNCH is waiting for the hackathon results."]],
 feat:[["Daily punch-in","One tap a day. A Solana transaction signed by your Seeker through Seed Vault records that you're here."],["Verifiable receipt","A paper-style ticket with the timestamp, the exact split and an on-chain stamp."],["Paid gigs","Confirm a place is open, leave an honest review, scan a code. The list is a demo on devnet."]],
 steps:[["Install the signed APK","On a Seeker or an Android device with a Mobile Wallet Adapter wallet (Phantom, Solflare), set to devnet."],["Follow the guide","A step-by-step walkthrough to test every flow of the app, and the full project pitch for the hackathon jury."],["Verify on-chain","Receipt signatures are visible on the Solana explorer. Nothing is simulated."]],
@@ -372,9 +348,6 @@ function render(){
   $("#whyCards").innerHTML=t.why.map(function(w,i){return '<div class="card rv in"><div class="num">0'+(i+1)+'</div><h3>'+esc(w[0])+'</h3><p>'+esc(w[1])+'</p></div>'}).join("");
   $("#howTabs").innerHTML=t.how.map(function(h,i){return '<button aria-pressed="'+(i===step)+'" data-i="'+i+'"><span>0'+(i+1)+'</span>'+esc(h[0])+'</button>'}).join("");
   $("#howInfo").innerHTML='<span class="tag g">0'+(step+1)+' / 04</span><h3>'+esc(t.how[step][0])+'</h3><p>'+esc(t.how[step][1])+'</p>';
-  $("#steps").innerHTML=t.steps.map(function(w,i){return '<div class="card rv in"><span class="tag">'+t.stepWord+' 0'+(i+1)+'</span><h3>'+esc(w[0])+'</h3><p>'+esc(w[1])+'</p></div>'}).join("");
-  $("#roadmap").innerHTML=t.road.map(function(w){return '<div class="ph'+(w[3]?" on":"")+'"><span class="tag'+(w[3]?" g":"")+'">'+esc(w[0])+'</span><h3>'+esc(w[1])+'</h3><p>'+esc(w[2])+'</p></div>'}).join("");
-  $("#princ").innerHTML=t.princ.map(function(w){return '<div class="card"><h3>'+esc(w[0])+'</h3><p>'+esc(w[1])+'</p></div>'}).join("");
   info();
 }
 function info(){
@@ -386,10 +359,6 @@ function info(){
 $$(".lang button").forEach(function(b){b.onclick=function(){lang=b.dataset.l;try{localStorage.setItem("snx-lang",lang)}catch(e){}render();watch()}});
 $$(".node").forEach(function(n){var f=function(){node=n.dataset.n;info()};n.addEventListener("click",f);n.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();f()}})});
 $("#howTabs").addEventListener("click",function(e){var b=e.target.closest("button");if(b){step=+b.dataset.i;render()}});
-/* donut */
-(function(){var segs=[[92,"#14F195"],[3,"#FFD21F"],[5,"#9945FF"]],r=40,c=2*Math.PI*r,o=0,s=$("#donut"),h="";
-  segs.forEach(function(g){h+='<circle class="seg" cx="60" cy="60" r="'+r+'" fill="none" stroke="'+g[1]+'" stroke-width="14" stroke-dasharray="0 '+c+'" data-d="'+(c*g[0]/100)+'" data-c="'+c+'" stroke-dashoffset="'+(-c*o/100)+'" transform="rotate(-90 60 60)" style="transition:stroke-dasharray 1.2s cubic-bezier(.2,.9,.3,1)"/>';o+=g[0]});
-  s.insertAdjacentHTML("beforeend",h+'<text x="60" y="67" text-anchor="middle" fill="#fff" font-size="21" font-weight="700" font-family="Space Grotesk">92 %</text>')})();
 /* reveal */
 var io=("IntersectionObserver" in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");$$(".seg",e.target).forEach(function(c){c.setAttribute("stroke-dasharray",c.dataset.d+" "+c.dataset.c)});io.unobserve(e.target)}})},{threshold:.12}):null;
 function watch(){$$(".rv:not(.in)").forEach(function(e){if(io)io.observe(e);else e.classList.add("in")})}
