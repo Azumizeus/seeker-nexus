@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DashWeb — Démo interactive avec données fictives</title>
+<meta name="description" content="Démo publique de DashWeb : comptes mail, modèles locaux et briefs fictifs. Aucune connexion à ton Mac, à Gmail ou à oMLX.">
+<meta name="theme-color" content="#0a0e14">
+<link rel="stylesheet" href="dashweb.css">
+<link rel="stylesheet" href="dashweb-demo.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="dashweb.html" aria-label="DashWeb">
+      <svg width="32" height="32" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--accent)"/><path d="M14 24 L24 14 L34 24 L24 34 Z" fill="var(--bg)" opacity=".9"/></svg>
+      <span><b>DashWeb</b><small data-t="brandSub">Démo interactive</small></span>
+    </a>
+    <span class="demo-badge" data-t="demoBadge">Démo · données fictives</span>
+    <div class="top-actions">
+      <a class="btn btn-sm top-back" href="dashweb.html" data-t="btnOverview">Vue d'ensemble</a>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Passer au thème clair" title="Passer au thème clair">☀️</button>
+      <div class="lang" role="group" aria-label="Langue" data-t-aria="langLabel">
+        <button type="button" data-l="fr" aria-pressed="true">FR</button>
+        <button type="button" data-l="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="demo-main">
+  <section class="demo-hero">
+    <span class="eyebrow" data-t="eyebrow">Démo publique · aucune installation</span>
+    <h1><span data-t="h1a">Essaie DashWeb</span> <span class="gold" data-t="h1b">avec des données d'exemple.</span></h1>
+    <p class="lead" data-t="lead">Cette page reproduit l'interface de DashWeb : comptes mail, modèles locaux et briefs. Les boutons fonctionnent, mais toutes les informations sont fictives.</p>
+    <p class="demo-warning"><span class="demo-warning-ico" aria-hidden="true">ⓘ</span><span data-t="warning">Démo publique : aucune connexion à ton Mac, à Gmail ou à oMLX. Les comptes, modèles, briefs et automatisations affichés sont inventés.</span></p>
+  </section>
+
+  <section class="app-shell" aria-labelledby="appTitle">
+    <div class="app-chrome">
+      <div class="app-chrome-left">
+        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="app-url" id="appTitle">127.0.0.1:3456 · démo</span>
+      </div>
+      <span class="demo-pill" data-t="fakePill">Données fictives</span>
+    </div>
+    <div class="app-body">
+      <aside class="app-side">
+        <div class="app-profile">
+          <span class="avatar" aria-hidden="true">N</span>
+          <span class="profile-txt"><b>Nova Studio</b><small data-t="profilePlan">Offre démo</small></span>
+        </div>
+        <nav class="app-nav" aria-label="Navigation de la démo" data-t-aria="demoNavLabel">
+          <button type="button" class="app-nav-btn is-active" data-view="overview" aria-current="page">🎛️ <span data-t="navOverview">Centre de contrôle</span></button>
+          <button type="button" class="app-nav-btn" data-view="accounts">📬 <span data-t="navAccounts">Comptes</span><span class="nav-count" id="nav-accounts-count">3</span></button>
+          <button type="button" class="app-nav-btn" data-view="models">🧠 <span data-t="navModels">Modèles locaux</span><span class="nav-count" id="nav-models-count">3</span></button>
+          <button type="button" class="app-nav-btn" data-view="briefs">📰 <span data-t="navBriefs">Briefs</span><span class="nav-count" id="nav-briefs-count">4</span></button>
+          <button type="button" class="app-nav-btn" data-view="automations">⚙️ <span data-t="navAutomations">Automatisations</span><span class="nav-count" id="nav-automations-count">5</span></button>
+        </nav>
+        <div class="app-side-note" data-t="sideNote">Aucune connexion réelle. Tout est simulé dans cette page.</div>
+      </aside>
+      <div class="app-main">
+        <div class="app-head">
+          <div>
+            <h2 id="view-title">Centre de contrôle</h2>
+            <p id="view-sub" class="app-sub"></p>
+          </div>
+          <button type="button" id="refresh-demo" class="btn btn-sm">↻ <span data-t="refresh">Actualiser</span></button>
+        </div>
+        <div class="kpis" id="kpis" aria-live="polite"></div>
+        <div id="view-root"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="demo-links">
+    <a href="dashweb.html" data-t="backDashweb">← Retour à la page DashWeb</a>
+    <a href="index.html" data-t="backSite">Seeker Nexus →</a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <span><span data-t="footContact">Contact :</span> <a href="mailto:seekernexus.eco@gmail.com">seekernexus.eco@gmail.com</a></span>
+    <span class="foot-links">
+      <a href="dashweb.html" data-t="navOverviewPage">Vue d'ensemble</a>
+      <a href="privacy.html" data-t="navPrivacy">Confidentialité</a>
+      <a href="terms.html" data-t="navTerms">Conditions</a>
+      <a href="index.html" data-t="navSite">Seeker Nexus</a>
+      <span>© 2026 AzumiZeus</span>
+    </span>
+  </div>
+</footer>
+
+<script src="dashweb-demo.js"></script>
+</body>
+</html>
