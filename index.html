@@ -140,7 +140,7 @@ footer .sl{font-weight:500;letter-spacing:.22em;font-size:13px}
   </g>
 </svg>
 </span>SEEKER NEXUS</a>
-  <div class="links"><a href="#eco" data-t="navEco"></a><a href="#why" data-t="navWhy"></a><a href="#how" data-t="navHow"></a><a href="produits.html" data-t="navProducts"></a><a href="#who" data-t="navWho"></a></div>
+  <div class="links"><a href="#eco" data-t="navEco"></a><a href="#why" data-t="navWhy"></a><a href="#how" data-t="navHow"></a><a href="produits.html" data-t="navProducts"></a><a href="dashweb.html" data-t="navDashweb"></a><a href="#who" data-t="navWho"></a></div>
   <div class="lang" role="group" aria-label="Langue"><button data-l="fr" aria-pressed="true">FR</button><button data-l="en" aria-pressed="false">EN</button></div>
 </div></nav>
 
@@ -150,7 +150,7 @@ footer .sl{font-weight:500;letter-spacing:.22em;font-size:13px}
     <span class="pill" data-t="pill"></span>
     <h1><span data-t="h1a"></span> <span class="gt" data-t="h1b"></span></h1>
     <p class="lead" data-t="sub"></p>
-    <div class="cta"><a class="btn pri" href="produits.html" data-t="cta1"></a><a class="btn" href="#why" data-t="cta2"></a></div>
+    <div class="cta"><a class="btn pri" href="produits.html" data-t="cta1"></a><a class="btn" href="#why" data-t="cta2"></a><a class="btn" href="dashweb.html" data-t="ctaDash"></a></div>
     <div class="slog"><span style="color:#14F195">BRAIN</span><span style="color:#4C9BFF">PLAY</span><span style="color:#9945FF">EARN</span><span style="color:#FFD21F">DOMINATE</span></div>
   </div>
   <div><svg class="hmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Seeker Nexus Ecosystem (animé)">
@@ -275,16 +275,16 @@ footer .sl{font-weight:500;letter-spacing:.22em;font-size:13px}
 <section class="big rv"><h2 data-t="ctaH2"></h2><a class="btn pri" href="produits.html" data-t="ctaBtn"></a></section>
 
 <footer><div class="sl"><span style="color:#14F195">BRAIN</span> · <span style="color:#4C9BFF">PLAY</span> · <span style="color:#9945FF">EARN</span> · <span style="color:#FFD21F">DOMINATE</span></div>
-<p data-t="footNote"></p><p>© Seeker Nexus Ecosystem · AzumiZeus</p></footer>
+<p data-t="footNote"></p><p><a href="dashweb.html" data-t="footDashweb" style="color:var(--bleu);text-decoration:underline;text-underline-offset:3px"></a></p><p>© Seeker Nexus Ecosystem · AzumiZeus</p></footer>
 
 <script>
 (function(){
 "use strict";
 var T={fr:{
-navEco:"Écosystème",navWhy:"Pourquoi",navHow:"Comment",navProducts:"Produits",navWho:"Par qui",
+navEco:"Écosystème",navWhy:"Pourquoi",navHow:"Comment",navProducts:"Produits",navDashweb:"DashWeb",navWho:"Par qui",
 pill:"Web3 · Bureau · Sécurité",h1a:"Des apps utiles, du mobile au bureau.",h1b:"Zéro simulation.",
 sub:"Une famille de produits : apps Web3 pour Solana et le téléphone Seeker, une app de bureau pour Mac et Windows, et des outils de sécurité. Chaque produit dit vrai : une action qui touche à l'argent est une vraie transaction signée, ou elle n'existe pas.",
-cta1:"Voir les produits",cta2:"Pourquoi cet écosystème",
+cta1:"Voir les produits",cta2:"Pourquoi cet écosystème",ctaDash:"Ouvrir DashWeb",
 ecoLab:"L'écosystème",ecoH2:"Un nœud central, des produits en orbite.",ecoP:"Cinq produits en trois familles : Web3 (PUNCH, BuildPact), bureau (Zeus Protocol) et sécurité (Aegis OmniSec, SOLSCAN OS). Chaque produit sort quand il est prêt.",
 dgHint:"Touche une des trois familles pour voir ses produits.",
 shotCap:"Capture réelle, Seeker physique (devnet)",pTitle:"PUNCH : Clock'in",pText:"Preuve de présence sur Solana. En démo devnet pour le hackathon CLOCK IN.",soonTitle:"À annoncer",soonText:"Un emplacement réservé pour la suite de l'écosystème.",
@@ -301,6 +301,7 @@ teLab:"Essayer PUNCH",teH2:"Teste la démo devnet.",
 roLab:"Feuille de route de PUNCH",roH2:"Du hackathon au mainnet.",
 whoLab:"Par qui",whoH2:"Créé par AzumiZeus.",whoP1:"Développeur et designer web, AzumiZeus construit Seeker Nexus Ecosystem produit après produit. Chaque produit sort quand il est prêt.",whoP2:"Le code de PUNCH : Clock'in est public sur GitHub.",whoBtn:"Suivre @IncDifuse sur X",
 ctaH2:"Découvre les produits de l'écosystème.",ctaBtn:"Voir les produits →",
+footDashweb:"Ouvrir DashWeb →",
 footNote:"Les produits sont en devnet : aucun fonds réel en jeu. Le mainnet suivra, produit par produit.",
 why:[["Une présence souvent fausse","Beaucoup d'apps de preuve de présence ne vérifient rien : n'importe qui peut simuler un pointage depuis un navigateur. Ici, la preuve vient d'un vrai téléphone Seeker."],["Un argent opaque","La répartition est souvent cachée derrière un système de points qui prétend être de l'argent. Dans PUNCH, la règle est imprimée sur chaque reçu."],["Un téléphone fait pour Solana","PUNCH signe ses transactions sur le Seeker avec Seed Vault (aussi compatible Android). Les autres produits vivent là où ça a du sens : Zeus Protocol en app de bureau (Mac, Windows à venir), Aegis OmniSec et SOLSCAN OS en web."]],
 how:[["Une plateforme par produit","PUNCH est natif mobile (Expo / React Native, Seeker ou Android). Les autres sont ailleurs : Zeus Protocol en app de bureau (Mac, Windows à venir), Aegis OmniSec et SOLSCAN OS en web."],["Signé par le téléphone ou le wallet","Chaque action qui compte est signée : via Seed Vault sur le Seeker pour PUNCH, via un wallet Solana (navigateur ou bureau) pour les autres. Aucun chiffre modifié en douce."],["Règles claires","Chaque produit explique ses propres règles, directement sur sa page. Tu sais ce que tu signes avant de signer."],["Devnet d'abord","Chaque produit est testé sur devnet, puis passe en mainnet quand il est prêt. PUNCH attend les résultats du hackathon."]],
@@ -309,10 +310,10 @@ steps:[["Installer l'APK signé","Sur un Seeker ou un appareil Android avec un w
 road:[["Phase 0 · Fait","Hackathon CLOCK IN","App native Expo / React Native, économie réelle sur devnet, reçus vérifiables, APK signé validé sur un Seeker réel.",1],["Phase 1 · Après le hackathon","Fondations on-chain","Programme Anchor de staking, serveur pour le trésor, vraies missions géolocalisées au niveau du pays, réputation.",0],["Phase 2 · Mainnet","Vraie valeur","Mint SKR officiel, USDC et USDT standard, staking audité avant tout dépôt réel.",0],["Phase 3 · Écosystème","Les autres produits","Zeus Protocol, Aegis OmniSec, SOLSCAN OS et BuildPact arrivent un par un, quand ils sont prêts.",0]],
 princ:[["PUNCH : répartition visible","La règle 92/3/5 figure sur chaque reçu, jamais cachée."],["PUNCH : position protégée","Aucune géolocalisation précise n'est stockée, seulement le pays."],["Web3 : rien de simulé","Une fonction qui touche à l'argent est une vraie transaction, ou elle n'existe pas."]],stepWord:"ÉTAPE"
 },en:{
-navEco:"Ecosystem",navWhy:"Why",navHow:"How",navProducts:"Products",navWho:"Who",
+navEco:"Ecosystem",navWhy:"Why",navHow:"How",navProducts:"Products",navDashweb:"DashWeb",navWho:"Who",
 pill:"Web3 · Desktop · Security",h1a:"Useful apps, from mobile to desktop.",h1b:"Zero simulation.",
 sub:"A family of products: Web3 apps for Solana and the Seeker phone, a desktop app for Mac and Windows, and security tools. Every product tells the truth: an action that touches money is a real signed transaction, or it doesn't exist.",
-cta1:"See the products",cta2:"Why this ecosystem",
+cta1:"See the products",cta2:"Why this ecosystem",ctaDash:"Open DashWeb",
 ecoLab:"The ecosystem",ecoH2:"One central node, products in orbit.",ecoP:"Five products in three families: Web3 (PUNCH, BuildPact), desktop (Zeus Protocol) and security (Aegis OmniSec, SOLSCAN OS). Each product ships when it's ready.",
 dgHint:"Tap one of the three families to see its products.",
 shotCap:"Real capture, physical Seeker (devnet)",pTitle:"PUNCH : Clock'in",pText:"Proof of presence on Solana. Devnet demo for the CLOCK IN hackathon.",soonTitle:"To be announced",soonText:"A slot reserved for what comes next in the ecosystem.",
@@ -329,6 +330,7 @@ teLab:"Try PUNCH",teH2:"Try the devnet demo.",
 roLab:"PUNCH roadmap",roH2:"From hackathon to mainnet.",
 whoLab:"Who",whoH2:"Built by AzumiZeus.",whoP1:"Web developer and designer, AzumiZeus builds Seeker Nexus Ecosystem one product at a time. Each product ships when it's ready.",whoP2:"The code for PUNCH : Clock'in is public on GitHub.",whoBtn:"Follow @IncDifuse on X",
 ctaH2:"Discover the ecosystem's products.",ctaBtn:"See the products →",
+footDashweb:"Open DashWeb →",
 footNote:"Products run on devnet: no real funds at stake. Mainnet will follow, product by product.",
 why:[["Presence is often faked","Many proof-of-presence apps verify nothing: anyone can fake a check-in from a browser. Here, the proof comes from a real Seeker phone."],["Opaque money","The split is often hidden behind a points system pretending to be money. In PUNCH, the rule is printed on every receipt."],["A phone built for Solana","PUNCH signs its transactions on the Seeker with Seed Vault (also compatible with Android). The other products live wherever makes sense: Zeus Protocol as a desktop app (Mac, Windows coming), Aegis OmniSec and SOLSCAN OS on the web."]],
 how:[["A platform per product","PUNCH is mobile-native (Expo / React Native, Seeker or Android). The others aren't: Zeus Protocol is a desktop app (Mac, Windows coming), Aegis OmniSec and SOLSCAN OS are on the web."],["Signed by the phone or the wallet","Every action that matters is signed: through Seed Vault on the Seeker for PUNCH, through a Solana wallet (browser or desktop) for the others. No number quietly changed."],["Clear rules","Each product explains its own rules on its own page. You know what you sign before you sign."],["Devnet first","Each product is tested on devnet, then goes to mainnet when ready. PUNCH is waiting for the hackathon results."]],

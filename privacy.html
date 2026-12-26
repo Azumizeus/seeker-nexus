@@ -4,43 +4,152 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Politique de confidentialité — DashWeb</title>
-<style>
-:root{color-scheme:dark}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#0b1020;color:#e8ecf5;line-height:1.65}
-main{max-width:820px;margin:0 auto;padding:48px 24px}
-h1{font-size:2rem;margin:0 0 8px}
-h2{margin-top:2rem;font-size:1.2rem}
-p,li{color:#c8d0e0}
-a{color:#8ab4ff}
-footer{margin-top:3rem;padding-top:1.5rem;border-top:1px solid #24304d;font-size:.95rem}
-</style>
+<meta name="description" content="Politique de confidentialité de DashWeb : données Google lues, utilisation, stockage local et suppression.">
+<meta name="theme-color" content="#0a0e14">
+<link rel="stylesheet" href="dashweb.css">
 </head>
 <body>
-<main>
-<p><a href="dashweb.html">← DashWeb</a></p>
-<h1>Politique de confidentialité — DashWeb</h1>
-<p>Dernière mise à jour : 26 décembre 2026.</p>
-<p>DashWeb est une application personnelle locale installée sur votre Mac. Cette politique explique quelles données Google sont accessibles et comment elles sont traitées.</p>
-<h2>1. Données Google auxquelles DashWeb accède</h2>
-<p>Lorsque vous connectez volontairement un compte Gmail dans DashWeb, l'application demande les autorisations Google suivantes :</p>
-<ul>
-<li><code>gmail.readonly</code> : lire les messages et fils de discussion du compte connecté.</li>
-<li><code>gmail.modify</code> : créer des brouillons et, si vous le demandez, appliquer des libellés ou déplacer des messages. DashWeb n'envoie jamais d'e-mail automatiquement.</li>
-</ul>
-<p>DashWeb n'accède pas à d'autres services Google (pas de Contacts, Drive, Agenda Google, etc.).</p>
-<h2>2. Utilisation de ces données</h2>
-<p>Les données Gmail sont utilisées uniquement pour afficher vos messages, produire les synthèses et briefs demandés dans DashWeb et, le cas échéant, préparer des brouillons que vous relisez et envoyez vous-même. Les données ne sont jamais utilisées pour la publicité, la revente, le profilage marketing ou un transfert à des tiers.</p>
-<h2>3. Stockage et transmission</h2>
-<p>DashWeb fonctionne localement sur votre ordinateur (serveur local <code>127.0.0.1:3456</code>). Les jetons OAuth et les messages récupérés sont stockés dans une base SQLite locale sur votre Mac. Aucune donnée Google n'est transmise à un serveur exploité par l'éditeur de DashWeb. Les seules communications réseau liées à Gmail sont effectuées directement entre votre Mac et les serveurs Google.</p>
-<h2>4. Conservation et suppression</h2>
-<p>Les données restent sur votre Mac aussi longtemps que vous gardez le compte connecté ou les historiques dans DashWeb. Vous pouvez supprimer un compte dans DashWeb, effacer la base locale, ou révoquer l'accès de DashWeb depuis la page « Applications tierces » de votre compte Google. La révocation empêche tout nouvel accès ; vous pouvez aussi demander la suppression via l'adresse de contact ci-dessous.</p>
-<h2>5. Sécurité</h2>
-<p>L'accès à DashWeb est limité à votre session macOS locale. Protégez votre Mac et votre compte Google par mot de passe et authentification à deux facteurs. Aucun système n'est parfaitement sûr ; ne connectez pas de compte que vous ne souhaitez pas voir figurer dans les données locales de cette application.</p>
-<h2>6. Conformité à la politique Google</h2>
-<p>DashWeb utilise les informations reçues des API Google uniquement pour fournir les fonctionnalités visibles de l'application, conformément à la <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Politique relative aux données utilisateur des services API Google</a>, y compris ses exigences d'utilisation limitée (Limited Use).</p>
-<h2>7. Modifications et contact</h2>
-<p>Cette politique peut être mise à jour pour refléter des changements de l'application. La date de dernière mise à jour figure en haut de cette page. Pour toute question ou demande liée à vos données : <a href="mailto:dunkcashcoins@gmail.com">dunkcashcoins@gmail.com</a>.</p>
-<footer><p><a href="terms.html">Conditions d'utilisation</a> · <a href="dashweb.html">Accueil DashWeb</a></p></footer>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="dashweb.html" aria-label="DashWeb">
+      <svg width="32" height="32" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--accent)"/><path d="M14 24 L24 14 L34 24 L24 34 Z" fill="var(--bg)" opacity=".9"/></svg>
+      <span><b>DashWeb</b><small data-t="brandSub">Tableau de bord local</small></span>
+    </a>
+    <nav class="top-nav" data-t-aria="navLabel" aria-label="Navigation">
+      <a href="dashweb.html" data-t="navOverview">Vue d'ensemble</a>
+      <a href="privacy.html" aria-current="page" data-t="navPrivacy">Confidentialité</a>
+      <a href="terms.html" data-t="navTerms">Conditions</a>
+      <a href="index.html" data-t="navSite">Seeker Nexus</a>
+    </nav>
+    <div class="top-actions">
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Passer au thème clair" title="Passer au thème clair">☀️</button>
+      <div class="lang" role="group" aria-label="Langue" data-t-aria="langLabel">
+        <button type="button" data-l="fr" aria-pressed="true">FR</button>
+        <button type="button" data-l="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="doc">
+    <header class="doc-head">
+      <span class="eyebrow" data-t="docEyebrow">DashWeb · Confidentialité</span>
+      <h1 data-t="h1">Politique de confidentialité</h1>
+      <p class="updated" data-t="updated">Dernière mise à jour : 26 décembre 2026.</p>
+    </header>
+    <p data-t="intro">DashWeb est une application personnelle locale installée sur ton Mac. Cette politique explique quelles données Google sont accessibles et comment elles sont traitées.</p>
+
+    <h2><span class="num">1</span><span data-t="h2_1">Données Google auxquelles DashWeb accède</span></h2>
+    <p data-t="p1a">Lorsque tu connectes volontairement un compte Gmail dans DashWeb, l'application demande les autorisations Google suivantes :</p>
+    <ul>
+      <li><code>gmail.readonly</code><span data-t="scope1"> : lire les messages et fils de discussion du compte connecté.</span></li>
+      <li><code>gmail.modify</code><span data-t="scope2"> : créer des brouillons et, si tu le demandes, appliquer des libellés ou déplacer des messages. DashWeb n'envoie jamais d'e-mail automatiquement.</span></li>
+    </ul>
+    <p data-t="p1b">DashWeb n'accède pas à d'autres services Google (pas de Contacts, Drive, Agenda Google, etc.).</p>
+
+    <h2><span class="num">2</span><span data-t="h2_2">Utilisation de ces données</span></h2>
+    <p data-t="p2">Les données Gmail sont utilisées uniquement pour afficher tes messages, produire les synthèses et briefs demandés dans DashWeb et, le cas échéant, préparer des brouillons que tu relis et envoies toi-même. Les données ne sont jamais utilisées pour la publicité, la revente, le profilage marketing ou un transfert à des tiers.</p>
+
+    <h2><span class="num">3</span><span data-t="h2_3">Stockage et transmission</span></h2>
+    <p><span data-t="p3a">DashWeb fonctionne localement sur ton ordinateur (serveur</span> <code>127.0.0.1:3456</code><span data-t="p3b">). Les jetons OAuth et les messages récupérés sont stockés dans une base SQLite locale sur ton Mac. Aucune donnée Google n'est transmise à un serveur exploité par l'éditeur de DashWeb. Les seules communications réseau liées à Gmail sont effectuées directement entre ton Mac et les serveurs Google.</span></p>
+
+    <h2><span class="num">4</span><span data-t="h2_4">Conservation et suppression</span></h2>
+    <p data-t="p4">Les données restent sur ton Mac aussi longtemps que tu gardes le compte connecté ou les historiques dans DashWeb. Tu peux supprimer un compte dans DashWeb, effacer la base locale, ou révoquer l'accès de DashWeb depuis la page « Applications tierces » de ton compte Google. La révocation empêche tout nouvel accès ; tu peux aussi demander la suppression via l'adresse de contact ci-dessous.</p>
+
+    <h2><span class="num">5</span><span data-t="h2_5">Sécurité</span></h2>
+    <p data-t="p5">L'accès à DashWeb est limité à ta session macOS locale. Protège ton Mac et ton compte Google par mot de passe et authentification à deux facteurs. Aucun système n'est parfaitement sûr ; ne connecte pas de compte que tu ne souhaites pas voir figurer dans les données locales de cette application.</p>
+
+    <h2><span class="num">6</span><span data-t="h2_6">Conformité à la politique Google</span></h2>
+    <p><span data-t="p6a">DashWeb utilise les informations reçues des API Google uniquement pour fournir les fonctionnalités visibles de l'application, conformément à la</span> <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener" data-t="p6link">Politique relative aux données utilisateur des services API Google</a><span data-t="p6b">, y compris ses exigences d'utilisation limitée (Limited Use).</span></p>
+
+    <h2><span class="num">7</span><span data-t="h2_7">Modifications et contact</span></h2>
+    <p><span data-t="p7a">Cette politique peut être mise à jour pour refléter des changements de l'application. La date de dernière mise à jour figure en haut de cette page. Pour toute question ou demande liée à tes données :</span> <a href="mailto:seekernexus.eco@gmail.com">seekernexus.eco@gmail.com</a></p>
+
+    <p class="doc-foot"><a href="dashweb.html" data-t="backHome">← Retour à DashWeb</a> · <a href="terms.html" data-t="footTerms">Conditions d'utilisation</a></p>
+  </article>
 </main>
+
+<footer>
+  <div class="wrap foot-in">
+    <span><span data-t="footContact">Contact :</span> <a href="mailto:seekernexus.eco@gmail.com">seekernexus.eco@gmail.com</a></span>
+    <span class="foot-links">
+      <a href="dashweb.html" data-t="navOverview">Vue d'ensemble</a>
+      <a href="terms.html" data-t="navTerms">Conditions</a>
+      <a href="index.html" data-t="navSite">Seeker Nexus</a>
+      <span>© 2026 AzumiZeus</span>
+    </span>
+  </div>
+</footer>
+
+<script>
+window.DW_T = {
+  fr: {
+    pageTitle: "Politique de confidentialité — DashWeb",
+    metaDesc: "Politique de confidentialité de DashWeb : données Google lues, utilisation, stockage local et suppression.",
+    brandSub: "Tableau de bord local",
+    navLabel: "Navigation", langLabel: "Langue",
+    themeToLight: "Passer au thème clair", themeToDark: "Passer au thème sombre",
+    navOverview: "Vue d'ensemble", navPrivacy: "Confidentialité", navTerms: "Conditions", navSite: "Seeker Nexus",
+    docEyebrow: "DashWeb · Confidentialité", h1: "Politique de confidentialité",
+    updated: "Dernière mise à jour : 26 décembre 2026.",
+    intro: "DashWeb est une application personnelle locale installée sur ton Mac. Cette politique explique quelles données Google sont accessibles et comment elles sont traitées.",
+    h2_1: "Données Google auxquelles DashWeb accède",
+    p1a: "Lorsque tu connectes volontairement un compte Gmail dans DashWeb, l'application demande les autorisations Google suivantes :",
+    scope1: " : lire les messages et fils de discussion du compte connecté.",
+    scope2: " : créer des brouillons et, si tu le demandes, appliquer des libellés ou déplacer des messages. DashWeb n'envoie jamais d'e-mail automatiquement.",
+    p1b: "DashWeb n'accède pas à d'autres services Google (pas de Contacts, Drive, Agenda Google, etc.).",
+    h2_2: "Utilisation de ces données",
+    p2: "Les données Gmail sont utilisées uniquement pour afficher tes messages, produire les synthèses et briefs demandés dans DashWeb et, le cas échéant, préparer des brouillons que tu relis et envoies toi-même. Les données ne sont jamais utilisées pour la publicité, la revente, le profilage marketing ou un transfert à des tiers.",
+    h2_3: "Stockage et transmission",
+    p3a: "DashWeb fonctionne localement sur ton ordinateur (serveur",
+    p3b: "). Les jetons OAuth et les messages récupérés sont stockés dans une base SQLite locale sur ton Mac. Aucune donnée Google n'est transmise à un serveur exploité par l'éditeur de DashWeb. Les seules communications réseau liées à Gmail sont effectuées directement entre ton Mac et les serveurs Google.",
+    h2_4: "Conservation et suppression",
+    p4: "Les données restent sur ton Mac aussi longtemps que tu gardes le compte connecté ou les historiques dans DashWeb. Tu peux supprimer un compte dans DashWeb, effacer la base locale, ou révoquer l'accès de DashWeb depuis la page « Applications tierces » de ton compte Google. La révocation empêche tout nouvel accès ; tu peux aussi demander la suppression via l'adresse de contact ci-dessous.",
+    h2_5: "Sécurité",
+    p5: "L'accès à DashWeb est limité à ta session macOS locale. Protège ton Mac et ton compte Google par mot de passe et authentification à deux facteurs. Aucun système n'est parfaitement sûr ; ne connecte pas de compte que tu ne souhaites pas voir figurer dans les données locales de cette application.",
+    h2_6: "Conformité à la politique Google",
+    p6a: "DashWeb utilise les informations reçues des API Google uniquement pour fournir les fonctionnalités visibles de l'application, conformément à la",
+    p6link: "Politique relative aux données utilisateur des services API Google",
+    p6b: ", y compris ses exigences d'utilisation limitée (Limited Use).",
+    h2_7: "Modifications et contact",
+    p7a: "Cette politique peut être mise à jour pour refléter des changements de l'application. La date de dernière mise à jour figure en haut de cette page. Pour toute question ou demande liée à tes données :",
+    backHome: "← Retour à DashWeb", footTerms: "Conditions d'utilisation", footContact: "Contact :"
+  },
+  en: {
+    pageTitle: "Privacy Policy — DashWeb",
+    metaDesc: "DashWeb privacy policy: Google data read, use, local storage and deletion.",
+    brandSub: "Local dashboard",
+    navLabel: "Navigation", langLabel: "Language",
+    themeToLight: "Switch to light theme", themeToDark: "Switch to dark theme",
+    navOverview: "Overview", navPrivacy: "Privacy", navTerms: "Terms", navSite: "Seeker Nexus",
+    docEyebrow: "DashWeb · Privacy", h1: "Privacy Policy",
+    updated: "Last updated: December 26, 2026.",
+    intro: "DashWeb is a local personal app installed on your Mac. This policy explains which Google data is accessed and how it is handled.",
+    h2_1: "Google data DashWeb accesses",
+    p1a: "When you voluntarily connect a Gmail account in DashWeb, the app requests the following Google permissions:",
+    scope1: ": read messages and threads in the connected account.",
+    scope2: ": create drafts and, if you ask, apply labels or move messages. DashWeb never sends email automatically.",
+    p1b: "DashWeb does not access other Google services (no Contacts, Drive, Google Calendar, etc.).",
+    h2_2: "How this data is used",
+    p2: "Gmail data is used only to display your messages, produce the summaries and briefs requested in DashWeb and, where applicable, prepare drafts that you review and send yourself. Data is never used for advertising, resale, marketing profiling or transfer to third parties.",
+    h2_3: "Storage and transmission",
+    p3a: "DashWeb runs locally on your computer (server",
+    p3b: "). OAuth tokens and fetched messages are stored in a local SQLite database on your Mac. No Google data is sent to a server run by the DashWeb publisher. The only network communications related to Gmail happen directly between your Mac and Google's servers.",
+    h2_4: "Retention and deletion",
+    p4: "Data stays on your Mac for as long as you keep the account connected or keep histories in DashWeb. You can delete an account in DashWeb, erase the local database, or revoke DashWeb's access from the 'Third-party apps' page of your Google account. Revoking access stops any new access; you can also request deletion through the contact address below.",
+    h2_5: "Security",
+    p5: "Access to DashWeb is limited to your local macOS session. Protect your Mac and your Google account with a password and two-factor authentication. No system is perfectly secure; do not connect an account you do not want to appear in this app's local data.",
+    h2_6: "Compliance with Google's policy",
+    p6a: "DashWeb uses information received from Google APIs only to provide the app's visible features, in accordance with the",
+    p6link: "Google API Services User Data Policy",
+    p6b: ", including its Limited Use requirements.",
+    h2_7: "Changes and contact",
+    p7a: "This policy may be updated to reflect changes to the app. The last updated date is shown at the top of this page. For any question or request about your data:",
+    backHome: "← Back to DashWeb", footTerms: "Terms of use", footContact: "Contact:"
+  }
+};
+</script>
+<script src="dashweb-pages.js"></script>
 </body>
 </html>

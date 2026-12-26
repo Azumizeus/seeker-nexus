@@ -4,33 +4,123 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Conditions d'utilisation — DashWeb</title>
-<style>
-:root{color-scheme:dark}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#0b1020;color:#e8ecf5;line-height:1.65}
-main{max-width:820px;margin:0 auto;padding:48px 24px}
-h1{font-size:2rem;margin:0 0 8px}
-h2{margin-top:2rem;font-size:1.2rem}
-p,li{color:#c8d0e0}
-a{color:#8ab4ff}
-footer{margin-top:3rem;padding-top:1.5rem;border-top:1px solid #24304d;font-size:.95rem}
-</style>
+<meta name="description" content="Conditions d'utilisation de DashWeb : service local, compte Google, utilisation acceptable et responsabilité.">
+<meta name="theme-color" content="#0a0e14">
+<link rel="stylesheet" href="dashweb.css">
 </head>
 <body>
-<main>
-<p><a href="dashweb.html">← DashWeb</a></p>
-<h1>Conditions d'utilisation — DashWeb</h1>
-<p>Dernière mise à jour : 26 décembre 2026.</p>
-<h2>1. Service</h2>
-<p>DashWeb est une application personnelle locale installée sur votre Mac. Elle centralise des comptes Gmail que vous connectez vous-même, des briefs et des outils personnels. L'application est fournie gratuitement, « en l'état », sans garantie de disponibilité ni d'absence d'erreur.</p>
-<h2>2. Compte Google et autorisations</h2>
-<p>Vous restez propriétaire de votre compte Google et responsable de son utilisation. Vous pouvez révoquer à tout moment l'accès de DashWeb depuis votre compte Google. DashWeb ne vend ni ne partage vos données ; voir la <a href="privacy.html">politique de confidentialité</a>.</p>
-<h2>3. Utilisation acceptable</h2>
-<p>Vous vous engagez à n'utiliser DashWeb que pour vos propres comptes et dans le respect de la loi et des conditions d'utilisation de Google. Vous ne devez pas utiliser l'application pour envoyer des messages non sollicités, surveiller le compte d'autrui ou contourner les règles de sécurité de Google.</p>
-<h2>4. Responsabilité</h2>
-<p>Dans la limite permise par la loi, l'éditeur de DashWeb ne peut être tenu responsable des dommages indirects, pertes de données ou conséquences liées à l'utilisation de l'application. Sauvegardez régulièrement vos données et vérifiez les brouillons avant tout envoi.</p>
-<h2>5. Modification et droit applicable</h2>
-<p>Ces conditions peuvent évoluer ; la date de mise à jour figure en haut de la page. Elles sont régies par le droit français. Pour toute question : <a href="mailto:dunkcashcoins@gmail.com">dunkcashcoins@gmail.com</a>.</p>
-<footer><p><a href="privacy.html">Politique de confidentialité</a> · <a href="dashweb.html">Accueil DashWeb</a></p></footer>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="dashweb.html" aria-label="DashWeb">
+      <svg width="32" height="32" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--accent)"/><path d="M14 24 L24 14 L34 24 L24 34 Z" fill="var(--bg)" opacity=".9"/></svg>
+      <span><b>DashWeb</b><small data-t="brandSub">Tableau de bord local</small></span>
+    </a>
+    <nav class="top-nav" data-t-aria="navLabel" aria-label="Navigation">
+      <a href="dashweb.html" data-t="navOverview">Vue d'ensemble</a>
+      <a href="privacy.html" data-t="navPrivacy">Confidentialité</a>
+      <a href="terms.html" aria-current="page" data-t="navTerms">Conditions</a>
+      <a href="index.html" data-t="navSite">Seeker Nexus</a>
+    </nav>
+    <div class="top-actions">
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Passer au thème clair" title="Passer au thème clair">☀️</button>
+      <div class="lang" role="group" aria-label="Langue" data-t-aria="langLabel">
+        <button type="button" data-l="fr" aria-pressed="true">FR</button>
+        <button type="button" data-l="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="doc">
+    <header class="doc-head">
+      <span class="eyebrow" data-t="docEyebrow">DashWeb · Conditions</span>
+      <h1 data-t="h1">Conditions d'utilisation</h1>
+      <p class="updated" data-t="updated">Dernière mise à jour : 26 décembre 2026.</p>
+    </header>
+    <p data-t="intro">Ces conditions s'appliquent à l'utilisation de DashWeb, application personnelle locale installée sur ton Mac.</p>
+
+    <h2><span class="num">1</span><span data-t="h2_1">Service</span></h2>
+    <p data-t="p1">DashWeb est une application personnelle locale installée sur ton Mac. Elle centralise des comptes Gmail que tu connectes toi-même, des briefs et des outils personnels. L'application est fournie gratuitement, « en l'état », sans garantie de disponibilité ni d'absence d'erreur.</p>
+
+    <h2><span class="num">2</span><span data-t="h2_2">Compte Google et autorisations</span></h2>
+    <p><span data-t="p2a">Tu restes propriétaire de ton compte Google et responsable de son utilisation. Tu peux révoquer à tout moment l'accès de DashWeb depuis ton compte Google. DashWeb ne vend ni ne partage tes données ; voir la</span> <a href="privacy.html" data-t="p2link">politique de confidentialité</a>.</p>
+
+    <h2><span class="num">3</span><span data-t="h2_3">Utilisation acceptable</span></h2>
+    <p data-t="p3">Tu t'engages à n'utiliser DashWeb que pour tes propres comptes et dans le respect de la loi et des conditions d'utilisation de Google. Tu ne dois pas utiliser l'application pour envoyer des messages non sollicités, surveiller le compte d'autrui ou contourner les règles de sécurité de Google.</p>
+
+    <h2><span class="num">4</span><span data-t="h2_4">Responsabilité</span></h2>
+    <p data-t="p4">Dans la limite permise par la loi, l'éditeur de DashWeb ne peut être tenu responsable des dommages indirects, pertes de données ou conséquences liées à l'utilisation de l'application. Sauvegarde régulièrement tes données et vérifie les brouillons avant tout envoi.</p>
+
+    <h2><span class="num">5</span><span data-t="h2_5">Modification et droit applicable</span></h2>
+    <p><span data-t="p5a">Ces conditions peuvent évoluer ; la date de mise à jour figure en haut de la page. Elles sont régies par le droit français. Pour toute question :</span> <a href="mailto:seekernexus.eco@gmail.com">seekernexus.eco@gmail.com</a></p>
+
+    <p class="doc-foot"><a href="dashweb.html" data-t="backHome">← Retour à DashWeb</a> · <a href="privacy.html" data-t="footPrivacy">Politique de confidentialité</a></p>
+  </article>
 </main>
+
+<footer>
+  <div class="wrap foot-in">
+    <span><span data-t="footContact">Contact :</span> <a href="mailto:seekernexus.eco@gmail.com">seekernexus.eco@gmail.com</a></span>
+    <span class="foot-links">
+      <a href="dashweb.html" data-t="navOverview">Vue d'ensemble</a>
+      <a href="privacy.html" data-t="navPrivacy">Confidentialité</a>
+      <a href="index.html" data-t="navSite">Seeker Nexus</a>
+      <span>© 2026 AzumiZeus</span>
+    </span>
+  </div>
+</footer>
+
+<script>
+window.DW_T = {
+  fr: {
+    pageTitle: "Conditions d'utilisation — DashWeb",
+    metaDesc: "Conditions d'utilisation de DashWeb : service local, compte Google, utilisation acceptable et responsabilité.",
+    brandSub: "Tableau de bord local",
+    navLabel: "Navigation", langLabel: "Langue",
+    themeToLight: "Passer au thème clair", themeToDark: "Passer au thème sombre",
+    navOverview: "Vue d'ensemble", navPrivacy: "Confidentialité", navTerms: "Conditions", navSite: "Seeker Nexus",
+    docEyebrow: "DashWeb · Conditions", h1: "Conditions d'utilisation",
+    updated: "Dernière mise à jour : 26 décembre 2026.",
+    intro: "Ces conditions s'appliquent à l'utilisation de DashWeb, application personnelle locale installée sur ton Mac.",
+    h2_1: "Service",
+    p1: "DashWeb est une application personnelle locale installée sur ton Mac. Elle centralise des comptes Gmail que tu connectes toi-même, des briefs et des outils personnels. L'application est fournie gratuitement, « en l'état », sans garantie de disponibilité ni d'absence d'erreur.",
+    h2_2: "Compte Google et autorisations",
+    p2a: "Tu restes propriétaire de ton compte Google et responsable de son utilisation. Tu peux révoquer à tout moment l'accès de DashWeb depuis ton compte Google. DashWeb ne vend ni ne partage tes données ; voir la",
+    p2link: "politique de confidentialité",
+    h2_3: "Utilisation acceptable",
+    p3: "Tu t'engages à n'utiliser DashWeb que pour tes propres comptes et dans le respect de la loi et des conditions d'utilisation de Google. Tu ne dois pas utiliser l'application pour envoyer des messages non sollicités, surveiller le compte d'autrui ou contourner les règles de sécurité de Google.",
+    h2_4: "Responsabilité",
+    p4: "Dans la limite permise par la loi, l'éditeur de DashWeb ne peut être tenu responsable des dommages indirects, pertes de données ou conséquences liées à l'utilisation de l'application. Sauvegarde régulièrement tes données et vérifie les brouillons avant tout envoi.",
+    h2_5: "Modification et droit applicable",
+    p5a: "Ces conditions peuvent évoluer ; la date de mise à jour figure en haut de la page. Elles sont régies par le droit français. Pour toute question :",
+    backHome: "← Retour à DashWeb", footPrivacy: "Politique de confidentialité", footContact: "Contact :"
+  },
+  en: {
+    pageTitle: "Terms of Use — DashWeb",
+    metaDesc: "DashWeb terms of use: local service, Google account, acceptable use and liability.",
+    brandSub: "Local dashboard",
+    navLabel: "Navigation", langLabel: "Language",
+    themeToLight: "Switch to light theme", themeToDark: "Switch to dark theme",
+    navOverview: "Overview", navPrivacy: "Privacy", navTerms: "Terms", navSite: "Seeker Nexus",
+    docEyebrow: "DashWeb · Terms", h1: "Terms of Use",
+    updated: "Last updated: December 26, 2026.",
+    intro: "These terms apply to the use of DashWeb, a local personal app installed on your Mac.",
+    h2_1: "Service",
+    p1: "DashWeb is a local personal app installed on your Mac. It brings together Gmail accounts you connect yourself, briefs and personal tools. The app is provided free of charge, 'as is', with no guarantee of availability or freedom from errors.",
+    h2_2: "Google account and permissions",
+    p2a: "You remain the owner of your Google account and responsible for its use. You can revoke DashWeb's access from your Google account at any time. DashWeb does not sell or share your data; see the",
+    p2link: "privacy policy",
+    h2_3: "Acceptable use",
+    p3: "You agree to use DashWeb only for your own accounts and in compliance with the law and Google's terms of use. You must not use the app to send unsolicited messages, monitor someone else's account or circumvent Google's security rules.",
+    h2_4: "Liability",
+    p4: "To the extent permitted by law, the DashWeb publisher cannot be held liable for indirect damages, data loss or consequences related to use of the app. Back up your data regularly and check drafts before sending anything.",
+    h2_5: "Changes and governing law",
+    p5a: "These terms may change; the last updated date is shown at the top of the page. They are governed by French law. For any question:",
+    backHome: "← Back to DashWeb", footPrivacy: "Privacy policy", footContact: "Contact:"
+  }
+};
+</script>
+<script src="dashweb-pages.js"></script>
 </body>
 </html>
